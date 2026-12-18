@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "PIP",
+    "CPC"
+  ],
+  "key": {
+    "C": "minecraft:coal_block",
+    "P": "#minecraft:planks",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "hearthcolony:hearth_core",
+    "count": 1
+  }
+}

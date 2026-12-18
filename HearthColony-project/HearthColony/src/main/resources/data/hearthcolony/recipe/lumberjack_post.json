@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LAL",
+    "LTL",
+    "LLL"
+  ],
+  "key": {
+    "L": "#minecraft:logs",
+    "A": "minecraft:iron_axe",
+    "T": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "hearthcolony:lumberjack_post",
+    "count": 1
+  }
+}

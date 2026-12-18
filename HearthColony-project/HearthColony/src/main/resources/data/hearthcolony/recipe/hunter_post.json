@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PLP",
+    "BFB",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "L": "minecraft:leather",
+    "B": "minecraft:bone",
+    "F": "minecraft:campfire"
+  },
+  "result": {
+    "id": "hearthcolony:hunter_post",
+    "count": 1
+  }
+}
