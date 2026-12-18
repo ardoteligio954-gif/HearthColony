@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "hearthcolony:item/lumberjack_axe"
+  }
+}

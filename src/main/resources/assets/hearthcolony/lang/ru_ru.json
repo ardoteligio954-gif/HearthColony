@@ -1,0 +1,10 @@
+{
+  "item.hearthcolony.hearth_core": "Ядро костра",
+  "item.hearthcolony.lumberjack_axe": "Топор лесоруба",
+  "block.hearthcolony.mailbox": "Почтовый ящик",
+  "block.hearthcolony.lumberjack_post": "Пост лесоруба",
+  "block.hearthcolony.hunter_post": "Пост охотника",
+  "block.hearthcolony.barracks_marker": "Казарменный маркер",
+  "entity.hearthcolony.colonist": "Житель колонии",
+  "generator.hearthcolony.island": "Hearth Colony: Остров"
+}

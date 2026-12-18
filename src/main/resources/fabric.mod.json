@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hearthcolony",
+  "version": "${version}",
+  "name": "Hearth Colony",
+  "description": "Остров, костёр, почта, жители-профессионалы и растущая колония.",
+  "authors": ["Hearth Colony"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.hearthcolony.HearthColony"],
+    "client": ["dev.hearthcolony.client.HearthColonyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "PAP"
+  ],
+  "key": {
+    "C": "minecraft:charcoal",
+    "P": "#minecraft:planks",
+    "A": "minecraft:iron_axe"
+  },
+  "result": {
+    "id": "hearthcolony:lumberjack_axe",
+    "count": 1
+  }
+}

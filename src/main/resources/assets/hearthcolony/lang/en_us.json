@@ -1,0 +1,10 @@
+{
+  "item.hearthcolony.hearth_core": "Hearth Core",
+  "item.hearthcolony.lumberjack_axe": "Lumberjack's Axe",
+  "block.hearthcolony.mailbox": "Mailbox",
+  "block.hearthcolony.lumberjack_post": "Lumberjack Post",
+  "block.hearthcolony.hunter_post": "Hunter Post",
+  "block.hearthcolony.barracks_marker": "Barracks Marker",
+  "entity.hearthcolony.colonist": "Colonist",
+  "generator.hearthcolony.island": "Hearth Colony: Island"
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hearthcolony:item/hearth_core"
+  }
+}
